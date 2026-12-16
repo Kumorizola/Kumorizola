@@ -8,11 +8,8 @@
 <p align="left">
       <a href="https://www.w3schools.com/css/" target="_blank">
         <img
-            alt="nodejs" width="40" height="40" /> </a> <a href="https://www.python.org" target="_blank"> <img
             src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
             alt="python" width="40" height="40" /> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" 
-            alt="typescript" width="40" height="40" /> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img
             src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" alt="photoshop" width="40" height="40"/> </a>
             <a href="https://www.adobe.com/products/premiere.html" target="_blank"> <img
             src="https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg" alt="Premiere pro" width="40" height="40"/> </a>
