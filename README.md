@@ -3,19 +3,6 @@
 
 - 🌐 MyAnimeList : [Kumorizola](https://myanimelist.net/animelist/Kumorizola)
 
-![Discord](https://discord.c99.nl/widget/theme-1/761213268009943051.png)
-<details>
-      <summary>Connect with me</summary>
-    <p align="left">
-        <a href="https://www.instagram.com/kumorizola/" target="blank"><img align="center"
-                src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-                alt="kumorizola" height="30" width="40" /></a>
-        <a href="https://discord.com" target="blank"><img align="center"
-                src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg"
-                alt="Kumori#5882" height="30" width="40" /></a>
-    </p>
-</details>
-
 <details>
     <summary align="left">Languages and Tools:</summary>
 <p align="left">
