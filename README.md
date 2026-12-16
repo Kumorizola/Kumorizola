@@ -16,17 +16,3 @@
             <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img 
             src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg" alt="illustrator" width="40" height="40"/> </a>
       
- </details>
- 
- <h2> My Recent MAL Activity</h2>
-<!-- MAL_ACTIVITY:start -->
-
-- 📺 Watched [Dr. Stone: Science Future Part 3](https://MyAnimeList.net/anime.php?id=62568) Episode 1 on (Jun 4, 1:34 AM)
-- 📺 Watched [Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2](https://MyAnimeList.net/anime.php?id=55888) Episode 12 on (May 23, 9:29 AM)
-- 📺 Watched [Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2](https://MyAnimeList.net/anime.php?id=55888) Episode 1 on (May 23, 4:55 AM)
-- 📺 Watched [Mushoku Tensei II: Isekai Ittara Honki Dasu](https://MyAnimeList.net/anime.php?id=51179) Episode 12 on (May 22, 6:08 AM)
-
-<!-- MAL_ACTIVITY:end -->
-
-  
-<h2 align="left"> <img src="https://media.discordapp.net/attachments/918405470073520168/919220018355523584/ezgif.com-gif-maker_1.gif">
